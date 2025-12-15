@@ -1,38 +1,108 @@
-# Ghost-UI
+<div align="center">
 
-### Steal like an artist. Turn any website's UI into your component library in 5 seconds.
+<!-- Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,8,10&height=200&section=header&text=👻%20GHOST-UI&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Turn%20Any%20Website%20Into%20Your%20Component%20Library&descAlignY=55&descSize=18"/>
 
-[![npm version](https://img.shields.io/npm/v/ghost-ui.svg)](https://www.npmjs.com/package/ghost-ui)
-[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/ghost-ui.svg)](https://chrome.google.com/webstore)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<br/>
 
-<p align="center">
-  <img src="docs/demo.gif" alt="Ghost-UI Demo" width="600">
+<!-- Badges Row 1 -->
+<p>
+<a href="https://www.npmjs.com/package/ghost-ui"><img src="https://img.shields.io/badge/npm-Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+<a href="https://chrome.google.com/webstore"><img src="https://img.shields.io/badge/Chrome-Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome"/></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"/></a>
+<a href="#"><img src="https://img.shields.io/badge/AI-Vision-9b59b6?style=for-the-badge" alt="AI Vision"/></a>
 </p>
 
-**Ghost-UI** captures interactions from any live website and generates clean, production-ready React/Vue/Svelte components using AI vision. See a beautiful animation on Apple's site? Record it. Get working code.
+<!-- Badges Row 2 -->
+<p>
+<img src="https://img.shields.io/badge/TypeScript-✓-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-Ready-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Vue-Ready-4FC08D?style=flat-square&logo=vue.js&logoColor=white" alt="Vue"/>
+<img src="https://img.shields.io/badge/Svelte-Ready-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte"/>
+<img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
+<img src="https://img.shields.io/badge/Framer-Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion"/>
+</p>
 
-## The Problem
+<br/>
+
+<!-- Tagline Box -->
+<table>
+<tr>
+<td>
 
 ```
-You: *sees amazing navbar animation on Stripe*
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║   👻  GHOST-UI: Steal like an artist (in 5 seconds)                         ║
+║                                                                              ║
+║       🎯  Point and click any element on any website                         ║
+║       📹  Record hover states, animations, interactions                      ║
+║       🤖  AI Vision analyzes and generates clean code                        ║
+║       ⚛️   Output: React, Vue, Svelte, or Vanilla HTML/CSS                   ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Quick Links -->
+[**🚀 Quick Start**](#-quick-start) · [**✨ Features**](#-features) · [**🎬 How It Works**](#-how-it-works) · [**⚙️ Configuration**](#%EF%B8%8F-configuration) · [**🖥️ CLI**](#%EF%B8%8F-cli-commands) · [**📖 API**](#-api-usage)
+
+<br/>
+
+</div>
+
+---
+
+<br/>
+
+## 🎯 The Problem vs The Solution
+
+<table>
+<tr>
+<td width="50%">
+
+### ❌ The Problem
+```
+You: *sees amazing navbar on Stripe*
 You: *opens DevTools*
-You: *sees 47 minified CSS classes and obfuscated JS*
+You: *sees 47 minified CSS classes*
+You: *sees obfuscated JavaScript*
 You: *cries*
-You: *spends 3 hours recreating from scratch*
+You: *spends 3 hours recreating*
 ```
 
-## The Solution
+</td>
+<td width="50%">
 
+### ✅ The Solution
 ```
 You: *clicks Ghost-UI extension*
 You: *hovers over the navbar*
 You: *clicks "Stop"*
-Ghost-UI: "Here's your Navbar.tsx with Framer Motion animations"
+
+Ghost-UI: "Here's your Navbar.tsx
+           with Framer Motion
+           animations"
+
 You: *ships feature before lunch*
 ```
 
-## Quick Start
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+<br/>
+
+## 🚀 Quick Start
 
 ### Browser Extension (Recommended)
 
@@ -42,7 +112,7 @@ You: *ships feature before lunch*
 4. Select an element or record an interaction
 5. Get your code!
 
-### CLI (For automation)
+### CLI (For Automation)
 
 ```bash
 # Install globally
@@ -55,33 +125,49 @@ ghost-ui capture https://stripe.com --selector ".navbar" --output Navbar.tsx
 ghost-ui record https://apple.com --duration 5s --output HeroAnimation.tsx
 ```
 
-## Features
+<br/>
 
-### Visual Element Capture
+---
+
+<br/>
+
+## ✨ Features
+
+### 🎯 Visual Element Capture
+
 Point and click to capture any element. Ghost-UI analyzes the visual appearance and generates semantic code.
 
-```bash
-# What you see
-┌─────────────────────────────────┐
-│  ████  Stripe                   │
-│  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━   │
-│  Products ▼  Solutions ▼  ...   │
-└─────────────────────────────────┘
-
-# What you get
-export function Navbar() {
-  return (
-    <nav className="flex items-center justify-between px-6 py-4">
-      <Logo />
-      <NavLinks />
-      <CTAButton />
-    </nav>
-  );
-}
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                       WHAT YOU SEE                              │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  ┌─────────────────────────────────┐                           │
+│  │  ████  Stripe                   │                           │
+│  │  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━   │                           │
+│  │  Products ▼  Solutions ▼  ...   │                           │
+│  └─────────────────────────────────┘                           │
+│                                                                 │
+├─────────────────────────────────────────────────────────────────┤
+│                       WHAT YOU GET                              │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  export function Navbar() {                                     │
+│    return (                                                     │
+│      <nav className="flex items-center justify-between">       │
+│        <Logo />                                                 │
+│        <NavLinks />                                             │
+│        <CTAButton />                                            │
+│      </nav>                                                     │
+│    );                                                           │
+│  }                                                              │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
 ```
 
-### Interaction Recording
-Record hover states, click animations, scroll effects, and more.
+### 📹 Interaction Recording
+
+Record hover states, click animations, scroll effects, and more:
 
 ```typescript
 // Captured from: apple.com hero section
@@ -107,28 +193,46 @@ export function HeroSection() {
 }
 ```
 
-### Multiple Output Formats
+### 🎨 Multiple Output Formats
+
+<div align="center">
 
 | Framework | Status | Animation Library |
-|-----------|--------|-------------------|
-| React + Tailwind | ✅ Full | Framer Motion |
-| React + CSS Modules | ✅ Full | CSS Animations |
-| Vue 3 + Tailwind | ✅ Full | Vue Transitions |
-| Svelte | ✅ Full | Svelte Transitions |
-| Vanilla HTML/CSS | ✅ Full | CSS Animations |
-| React Native | 🚧 Beta | Reanimated |
+|:---------:|:------:|:-----------------:|
+| **React + Tailwind** | ✅ Full | Framer Motion |
+| **React + CSS Modules** | ✅ Full | CSS Animations |
+| **Vue 3 + Tailwind** | ✅ Full | Vue Transitions |
+| **Svelte** | ✅ Full | Svelte Transitions |
+| **Vanilla HTML/CSS** | ✅ Full | CSS Animations |
+| **React Native** | 🚧 Beta | Reanimated |
 
-### Smart Animation Detection
+</div>
+
+### 🔍 Smart Animation Detection
 
 Ghost-UI doesn't just screenshot—it understands motion:
 
-- **CSS Transitions**: Captures timing, easing, properties
-- **CSS Animations**: Extracts keyframes
-- **JS Animations**: Records WAAPI, GSAP patterns
-- **Scroll Effects**: Detects parallax, reveal animations
-- **Hover States**: Captures interaction feedback
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                    ANIMATION DETECTION                          │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  ✅  CSS Transitions    → Captures timing, easing, properties   │
+│  ✅  CSS Animations     → Extracts keyframes                    │
+│  ✅  JS Animations      → Records WAAPI, GSAP patterns          │
+│  ✅  Scroll Effects     → Detects parallax, reveal animations   │
+│  ✅  Hover States       → Captures interaction feedback         │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
 
-## How It Works
+<br/>
+
+---
+
+<br/>
+
+## 🎬 How It Works
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -149,12 +253,24 @@ Ghost-UI doesn't just screenshot—it understands motion:
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-1. **Capture**: Browser extension or Playwright captures screenshot + computed styles + DOM structure
-2. **Analyze**: Vision-Language Model analyzes the visual design and interaction patterns
-3. **Generate**: Code generation engine outputs clean, semantic code in your chosen framework
-4. **Refine**: Optional iteration loop to adjust styling or behavior
+<div align="center">
 
-## Configuration
+| Step | Action |
+|:----:|:-------|
+| **1. Capture** | Browser extension or Playwright captures screenshot + computed styles + DOM structure |
+| **2. Analyze** | Vision-Language Model analyzes the visual design and interaction patterns |
+| **3. Generate** | Code generation engine outputs clean, semantic code in your chosen framework |
+| **4. Refine** | Optional iteration loop to adjust styling or behavior |
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## ⚙️ Configuration
 
 Create `ghost-ui.config.ts` in your project:
 
@@ -195,7 +311,13 @@ export default defineConfig({
 });
 ```
 
-## CLI Commands
+<br/>
+
+---
+
+<br/>
+
+## 🖥️ CLI Commands
 
 ```bash
 # Capture a single element
@@ -235,7 +357,13 @@ ghost-ui capture https://linear.app \
   --prompt "Make it dark mode with purple accents"
 ```
 
-## API Usage
+<br/>
+
+---
+
+<br/>
+
+## 📖 API Usage
 
 ```typescript
 import { GhostUI } from 'ghost-ui';
@@ -261,16 +389,13 @@ console.log(component.assets);
 // → Referenced images/icons
 ```
 
-## VS Code Extension
+<br/>
 
-Install the [Ghost-UI VS Code Extension](https://marketplace.visualstudio.com/items?itemName=ghost-ui) for inline component generation:
+---
 
-1. Open Command Palette (`Cmd+Shift+P`)
-2. Run "Ghost-UI: Capture Component"
-3. Enter URL and selector
-4. Component appears in your editor
+<br/>
 
-## Local AI Support
+## 🤖 Local AI Support
 
 Run completely offline with local models:
 
@@ -285,29 +410,59 @@ export default defineConfig({
 });
 ```
 
-Supported local providers:
-- [Ollama](https://ollama.ai) with LLaVA
-- [LocalAI](https://localai.io)
-- Any OpenAI-compatible endpoint
+<div align="center">
 
-## Ethical Usage
+| Provider | Link |
+|:--------:|:----:|
+| **Ollama** with LLaVA | [ollama.ai](https://ollama.ai) |
+| **LocalAI** | [localai.io](https://localai.io) |
+| **OpenAI-compatible** | Any endpoint |
 
-Ghost-UI is designed for **learning and inspiration**, not theft:
+</div>
 
-- ✅ Learn from great designs
-- ✅ Understand animation techniques
-- ✅ Speed up prototyping
-- ✅ Study accessibility patterns
-- ❌ Don't copy proprietary designs verbatim
-- ❌ Don't violate copyright
-- ❌ Don't pass off others' work as your own
+<br/>
 
-**Always credit inspiration and create original work.**
+---
 
-## Comparison
+<br/>
+
+## ⚖️ Ethical Usage
+
+<div align="center">
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                    GHOST-UI ETHICS                              │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  ✅  Learn from great designs                                   │
+│  ✅  Understand animation techniques                            │
+│  ✅  Speed up prototyping                                       │
+│  ✅  Study accessibility patterns                               │
+│                                                                 │
+│  ❌  Don't copy proprietary designs verbatim                    │
+│  ❌  Don't violate copyright                                    │
+│  ❌  Don't pass off others' work as your own                    │
+│                                                                 │
+│  ⚠️   Always credit inspiration and create original work        │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## 📊 Comparison
+
+<div align="center">
 
 | Feature | Ghost-UI | Screenshot-to-Code | Figma-to-Code |
-|---------|----------|-------------------|---------------|
+|:-------:|:--------:|:-----------------:|:-------------:|
 | Live website capture | ✅ | ❌ | ❌ |
 | Animation capture | ✅ | ❌ | ❌ |
 | Interaction recording | ✅ | ❌ | ❌ |
@@ -316,7 +471,15 @@ Ghost-UI is designed for **learning and inspiration**, not theft:
 | Browser extension | ✅ | ❌ | ❌ |
 | CLI tool | ✅ | ❌ | ❌ |
 
-## Roadmap
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## 🗺️ Roadmap
 
 - [x] Chrome extension
 - [x] Firefox extension
@@ -330,7 +493,13 @@ Ghost-UI is designed for **learning and inspiration**, not theft:
 - [ ] Design system extraction
 - [ ] Component library generation
 
-## Contributing
+<br/>
+
+---
+
+<br/>
+
+## 🤝 Contributing
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
@@ -341,12 +510,38 @@ pnpm install
 pnpm dev
 ```
 
-## License
-
-MIT © Ghost-UI Contributors
+<br/>
 
 ---
 
-<p align="center">
-  <b>Stop reverse-engineering. Start shipping.</b>
-</p>
+<br/>
+
+## 📄 License
+
+<div align="center">
+
+**MIT License** © Ghost-UI Contributors
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,8,10&height=100&section=footer"/>
+
+<br/>
+
+**👻 Ghost-UI** — *Stop reverse-engineering. Start shipping.*
+
+<br/>
+
+*"Good artists copy. Great artists ship before lunch."*
+
+<br/>
+
+[⬆ Back to Top](#-ghost-ui)
+
+</div>
